@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Verifying...</title>
+<script>
+(function() {
+  // Set the cookie
+  document.cookie = "allowedtocrawl=1; path=/; max-age=" + (60 * 60 * 2) + "; SameSite=Lax";
+
+  // Read back the cookie after a short delay
+  setTimeout(function() {
+    const hasCookie = document.cookie.indexOf("allowedtocrawl=") !== -1;
+    if (hasCookie) {
+      // Redirect back to original page
+      window.location.replace("/default.cgi/action/viewproducts/companyid/2321/");
+    } else {
+      document.body.innerHTML = "<h3>Cookies are required to continue.</h3><p>Please enable cookies and reload this page.</p>";
+    }
+  }, 300);
+})();
+</script>
+</head>
+<body>
+<p>Verifying your browser... please wait.</p>
+<noscript>
+  <h3>JavaScript Required</h3>
+  <p>This page uses JavaScript to verify your browser. Please enable JavaScript and reload.</p>
+</noscript>
+</body>
+</html>

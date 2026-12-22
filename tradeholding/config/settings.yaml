@@ -1,0 +1,51 @@
+# Timing & retries (random uniform delay between requests)
+# Kept on the slower side deliberately: single country at a time, no parallel
+# runs, to reduce IP-blocking risk until proxies are in place.
+request_delay_min_seconds: 2.0
+request_delay_max_seconds: 7.0
+request_delay_empty_min_seconds: 1.0
+request_delay_empty_max_seconds: 2.5
+fetch_max_retries: 10
+fetch_retry_base_seconds: 5
+fetch_retry_max_seconds: 60
+fetch_retry_rate_limit_seconds: 90
+
+# Pagination limits
+max_search_pages: 10
+max_product_pages: 10
+max_companies_per_combo: 100
+results_per_page: 20
+
+# TradeHolding search: 1=And, 2=Exact Phrase, 3=Or
+search_term_condition: 1
+
+# Cookie / session
+cookie_save_every_n_fetches: 25
+cookie_refresh_minutes: 25
+interactive_cookie_refresh_on_captcha: true
+
+# Block detection
+block_http_codes: [403, 429, 502, 503]
+rate_limit_http_codes: [429]
+block_body_patterns:
+  - forbidden
+  - access denied
+  - captcha
+  - verify you are human
+  - verifying your browser
+
+base_url: "https://www.tradeholding.net"
+
+# Keywords
+discovery_terms_file:
+  path: "C:/Users/durgesh/Downloads/0. ALL ENTITIES - List 2 (Master).csv"
+  entity_column: "Entity"
+  term_column: "Search Term"
+  category_column: "Category"
+discovery_db_suffix: "agri_catalog"
+
+# Skip profile fetch if company already scraped in these other DB suffixes.
+skip_profiles_scraped_in_suffixes: []
+
+source_platform: "TradeHolding"
+evidence_level: "confirmed"

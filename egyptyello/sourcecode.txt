@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="utf-8" /><meta http-equiv="Content-Language" content="en" /><meta name="viewport" content="initial-scale=1, maximum-scale=5, minimum-scale=1, user-scalable=1, width=device-width"><title>Business Platform for Growth - Egypt Business Directory - EgypYello.com</title><meta name="description" content="Business Network in Egypt, Find Companies Near Me, Read Reviews and Write Reviews. List Your Business and Expand Your Reach, Advertise your Business."/><link rel="preload" href="/css/main_v2.min.css?v=1281" as="style" /><link rel="stylesheet" type="text/css" href="/css/main_v2.min.css?v=1281" /><link rel="shortcut icon" href="https://www.egyptyello.com/favs/y-96.png" sizes="96x96" type="image/png" /><link rel="stylesheet" type="text/css" href="/css/index.min.css?v=1281" /><link rel="stylesheet" type="text/css" href="/css/more.min.css?v=1281" /><link rel="stylesheet" type="text/css" href="/css/memberships.min.css?v=1281" /><link rel="manifest" href="/manifest/egmanifest.json"><link rel="apple-touch-icon" href="/favs/y-96.png"><meta name="msapplication-config" content="none" /><meta name="theme-color" content="#ffffff"><meta name="msapplication-navbutton-color" content="#ffffff"><link rel="preconnect" href="https://ajax.googleapis.com"><link rel="preconnect" href="https://maxcdn.bootstrapcdn.com"><link rel="preconnect" href="https://googleads.g.doubleclick.net"><link rel="preconnect" href="https://fundingchoicesmessages.google.com">
+<link rel="alternate" type="application/rss+xml" title="Egypt Business Directory Feed" href="https://www.egyptyello.com/rss">
+<link rel="canonical" href="https://www.egyptyello.com" /><meta content="en_EG" property="og:locale"><meta property="og:type" content="website" /><meta property="og:title" content="Business Platform for Growth - Egypt Business Directory - EgypYello.com" /><meta property="og:url" content="https://www.egyptyello.com" /><meta property="og:image" content="https://www.egyptyello.com/img/def/yello.webp?v=10" /><meta property="og:image:width" content="1200" /><meta property="og:image:height" content="630" /><meta property="og:description" content="Business Network in Egypt, Find Companies Near Me, Read Reviews and Write Reviews. List Your Business and Expand Your Reach, Advertise your Business." /><meta name="twitter:card" content="summary_large_image" /><meta name="twitter:card" content="summary_large_image" /><meta name="twitter:title" content="Business Platform for Growth - Egypt Business Directory - EgypYello.com" /><meta name="twitter:description" content="Business Network in Egypt, Find Companies Near Me, Read Reviews and Write Reviews. List Your Business and Expand Your Reach, Advertise your Business." /><meta name="twitter:image" content="https://www.egyptyello.com/img/def/yello.webp?v=10" /><meta name="twitter:image:width" content="1200" /><meta name="twitter:image:height" content="630" /><script async src="https://www.googletagmanager.com/gtag/js?id=G-09S4GW7G5Z"></script><script>window.dataLayer = window.dataLayer || [];function gtag(){dataLayer.push(arguments);}gtag('js', new Date());gtag('config', 'G-09S4GW7G5Z');gtag("config", "G-KJZ6CRN0QB");</script></head><body><a id="nav-top"></a>
+<header><nav role="navigation" aria-label="Main Navigation"><a href="https://www.egyptyello.com" title="Egypt Business Directory - EgypYello.com" class="logo_link logo_yello" style="background-image: url(/img/logos/yello.png?v=51);">Egypt Business Directory - EgypYello.com</a><div id="login" class="round20 hidden"></div><div class="userbox userbox_en">
+<div id="userbox_menu"><button id="login_button" aria-label="Sign in" role="button" aria-expanded="true">Sign in</button>
+<a href="/create-business-listing" class="add_business"><span class="bli bli-circle-plus-header top_action_icon" aria-hidden="true"></span> Get Listed</a><a href="/saas" class="add_business"><span class="bli bli-database-header top_action_icon" aria-hidden="true"></span> Data Hub</a></div>
+<button class="m_header_link m_search_link search_call" data-pos="top" aria-label="Search" role="button" aria-expanded="false"><span class="bli bli-search-header header_nav_icon" aria-hidden="true" style="vertical-align:-3px"></span></button>
+<button class="m_header_link m_menu_link" aria-label="Browse" role="button" aria-expanded="false" data-ajaxload="0"><span class="bli bli-menu header_nav_icon" aria-hidden="true" style="vertical-align:-3px"></span></button>
+</div><div id="dm"><div id="dm_in"></div></div>	</nav></header>   
+<div class="index_home">
+<section>
+<div class="heading heading614 round30" style="background-image: url(/img/site/index/eg.jpg?v=2);">
+    <div class="heading_content">
+        <div>
+                        <h1>Find great businesses.<br/>Build new connections.<br/>Grow in Egypt.</h1>
+            <p class="heading614_text">Discover local companies, get your business noticed, and find your next opportunity.</p>
+        </div>
+        <nav class="heading614_actions" aria-label="Browse">
+            <a href="/browse-business-directory" class="heading614_action"><span class="heading614_icon"><span class="bli bli-grid" aria-hidden="true"></span></span><span>Browse</span></a>
+            <a href="/#" class="heading614_action search_index" data-pos="index"><span class="heading614_icon"><span class="bli bli-search" aria-hidden="true"></span></span><span>Search</span></a>
+            <a href="/create-business-listing" class="heading614_action heading614_featured"><span class="heading614_icon"><span class="bli bli-storefront" aria-hidden="true"></span></span><span>Get Listed</span></a>
+            <a href="/saas" class="heading614_action"><span class="heading614_icon"><span class="bli bli-database" aria-hidden="true"></span></span><span>Data Hub</span></a>
+        </nav>
+    </div>
+</div>
+</section>
+<div id="top" class="hidden"></div>
+<section>
+<div class="icategories_holder"><div class="scroller"><div class="icategories scroller_with_ul"><ul>
+<li><a href="/category/Restaurants" class="lazy-img lazy-bg"  data-bg="/img/site/icons/restaurants.svg">Restaurants</a></li><li><a href="/category/Vehicle_services" class="lazy-img lazy-bg"  data-bg="/img/site/icons/repair.svg">Automotive</a></li><li><a href="/category/Doctors_and_Clinics" class="lazy-img lazy-bg"  data-bg="/img/site/icons/hospitals.svg">Doctors</a></li><li><a href="/category/Shopping_centres" class="lazy-img lazy-bg"  data-bg="/img/site/icons/shopping.svg">Shopping</a></li><li><a href="/category/Lawyers" class="lazy-img lazy-bg"  data-bg="/img/site/icons/legal.svg">Legal</a></li><li><a href="/category/Estate_agents" class="lazy-img lazy-bg"  data-bg="/img/site/icons/realestate.svg">Real Estate</a></li><li><a href="/category/Construction_services" class="lazy-img lazy-bg"  data-bg="/img/site/icons/construction.svg">Contractors</a></li><li><a href="/category/Employment_agencies" class="lazy-img lazy-bg"  data-bg="/img/site/icons/employment.svg">Employment</a></li><li><a href="/category/Schools" class="lazy-img lazy-bg"  data-bg="/img/site/icons/schools.svg">Schools</a></li><li><a href="/browse-business-directory" class="lazy-img lazy-bg"  data-bg="/img/site/icons/more.svg">See All</a></li></ul></div></div>
+</section>
+<section class="white_padding">
+<div class="facts"><h2>Facts about us.</h2><ul><li><div class="ifacts_tag">Since</div><div class="ifacts_number">2009</div><div class="ifact_text">17 years of experience in the business directories market.</div></li><li><div class="ifacts_tag">Company listings</div><div class="ifacts_number">108,248</div><div class="ifact_text">Access up-to-date company listings with admin-verified profiles.</div></li><li><div class="ifacts_tag">Business reviews</div><div class="ifacts_number">91</div><div class="ifact_text">Genuine business reviews, human-approved.</div></li></ul></div><div class="clear"></div>
+</section>
+<div class="grey_container">
+<section>
+<div class="iicon index_section_art lazy-img lazy-bg" data-bg="/img/site/network-slate.png" aria-hidden="true"></div>
+<h2>Connect to our network. Expand your reach.</h2>
+<div class="ibusiness">
+Get Listed. Increase your visibility, attract new customers, and grow your business. Build a strong online reputation through reviews.<div class="index_memberships_new">
+    <div class="im_cards im_count_3" role="region" aria-label="Membership plans" tabindex="0">
+            <article class="im_card im_basic" data-plan="basic">
+            <div class="im_title"><h3>basic</h3><span class="im_discount">−50%</span></div>
+            <p class="im_purpose">Your place in the directory.</p>
+            <div class="im_price"><strong>20</strong><span>USD</span></div>
+            <div class="im_regular">Regular price <s>40 USD</s></div>
+            <div class="im_billing im_once">
+                <i class="fa fa-check-circle-o" aria-hidden="true"></i>
+                <span>One-time payment<small>Never pay again</small></span>
+            </div>
+                            <a href="/signup-business/basic" class="im_signup">Get Listed</a>                        <div class="im_placement"><strong>Standart listing</strong><p>Standart listing placement on: Search results, Selected categories, Listed keywords.</p></div>
+                        <ul class="im_limits"><li><span>Categories</span><b>3</b></li><li><span>Keywords</span><b>5</b></li><li><span>Photos</span><b>4</b></li><li><span>Products</span><b>10</b></li><li><span>Job offers</span><b>10</b></li><li><span>Leadership/Team profiles</span><b>10</b></li></ul>
+        </article>
+            <article class="im_card" data-plan="premium">
+            <div class="im_title"><h3>premium</h3><span class="im_discount">−50%</span></div>
+            <p class="im_purpose">Give your business more visibility.</p>
+            <div class="im_price"><strong>65</strong><span>USD</span></div>
+            <div class="im_regular">Regular price <s>130 USD</s></div>
+            <div class="im_billing im_annual">
+                <i class="fa fa-calendar" aria-hidden="true"></i>
+                <span>Annual subscription<small>Billed per year</small></span>
+            </div>
+                            <a href="/signup-business/premium" class="im_signup">Get Listed</a>                        <div class="im_placement"><strong>Highlighted listing</strong><p>Top listing placement on: Search results, Selected categories, Listed keywords.</p></div>
+                        <ul class="im_limits"><li><span>Categories</span><b>6</b></li><li><span>Keywords</span><b>10</b></li><li><span>Photos</span><b>15</b></li><li><span>Products</span><b>20</b></li><li><span>Job offers</span><b>30</b></li><li><span>Leadership/Team profiles</span><b>30</b></li></ul>
+        </article>
+            <article class="im_card" data-plan="lifetime">
+            <div class="im_title"><h3>lifetime</h3><span class="im_discount">−50%</span></div>
+            <p class="im_purpose">More room to showcase your business.</p>
+            <div class="im_price"><strong>145</strong><span>USD</span></div>
+            <div class="im_regular">Regular price <s>290 USD</s></div>
+            <div class="im_billing im_once">
+                <i class="fa fa-check-circle-o" aria-hidden="true"></i>
+                <span>One-time payment<small>Never pay again</small></span>
+            </div>
+                            <a href="/signup-business/lifetime" class="im_signup">Get Listed</a>                        <div class="im_placement"><strong>Highlighted listing</strong><p>Top listing placement on: Search results, Selected categories, Listed keywords.</p></div>
+                        <ul class="im_limits"><li><span>Categories</span><b>8</b></li><li><span>Keywords</span><b>15</b></li><li><span>Photos</span><b>100</b></li><li><span>Products</span><b>100</b></li><li><span>Job offers</span><b>100</b></li><li><span>Leadership/Team profiles</span><b>100</b></li></ul>
+        </article>
+        </div>
+    <section class="im_essentials" aria-labelledby="im_essentials_heading">
+        <h3 id="im_essentials_heading">Every plan includes your business essentials</h3>
+        <div class="im_essentials_grid">
+                    <div><h4>Business profile</h4><ul><li>Company name</li><li>Company description</li><li>Registration & VAT number</li><li>Year company established</li><li>Number of employees</li></ul></div>
+                    <div><h4>Contact details</h4><ul><li>Phone, Whatsapp, Fax number</li><li>Company email</li><li>Company website</li><li>Social media profile links</li><li>Company manager / Contact person</li></ul></div>
+                    <div><h4>Location & hours</h4><ul><li>Company address</li><li>Google Maps location</li><li>Business hours</li></ul></div>
+                </div>
+    </section>
+</div>
+</div>
+<br/>
+</section>	
+</div>
+
+<div class="grey_container grey_container2 index_updates"><section><div class="iicon index_section_art lazy-img lazy-bg" data-bg="/img/site/updates-slate.png" aria-hidden="true"></div><h2 class="h2_updates">New and updated companies.</h2>
+<div class="scroller"><div class="scroller_with_ul"><ul>
+<li><div class="feedback iupdated iup round20"><div class="status"> <div class="updated">UPDATED</div><div class="date">24 Sep, 2026</div></div><div class="company_link"><div class="image">B</div><a href="/company/454592/BroadNet_Technologies">BroadNet Technologies</a><div>Cairo</div></div></div><div class="feedback iupdated iup round20"><div class="status"> <div class="updated">UPDATED</div><div class="date">4 Sep, 2026</div></div><div class="company_link"><div class="image">A</div><a href="/company/456153/Al_Massriya_Al_Emaratiya">Al Massriya Al Emaratiya for Commercial Agencies, Import &amp; Export</a><div>10th of Ramadan City</div></div></div></li><li><div class="feedback iupdated iup round20"><div class="status"> <div class="updated">UPDATED</div><div class="date">4 Sep, 2026</div></div><div class="company_link"><div class="image">M</div><a href="/company/455056/MKY_Communications">MKY Communications</a><div>Giza</div></div></div><div class="feedback iupdated iup round20"><div class="status"> <div class="updated">UPDATED</div><div class="date">21 Aug, 2026</div></div><div class="company_link"><div class="image">P</div><a href="/company/358399/Pioneers_For_Contracting_Supplies">Pioneers For Contracting &amp; Supplying</a><div>Cairo</div></div></div></li><li><div class="feedback iupdated iup round20"><div class="status"> <div class="updated">UPDATED</div><div class="date">2 Jun, 2026</div></div><div class="company_link"><div class="image">L</div><a href="/company/454658/Lets_Explore_Egypt">Let&#039;s Explore Egypt</a><div>Giza</div></div></div><div class="feedback iupdated iup round20"><div class="status"> <div class="updated">UPDATED</div><div class="date">1 Apr, 2026</div></div><div class="company_link"><div class="image">T</div><a href="/company/456158/Tawakol_for_Synthetic_Leather_and_Artificial_Fur">Tawakol for Synthetic Leather and Artificial Fur</a><div>Cairo</div></div></div></li><li><div class="feedback iupdated iup round20"><div class="status"> <div class="updated">UPDATED</div><div class="date">26 Mar, 2026</div></div><div class="company_link"><div class="image">D</div><a href="/company/443245/DoubleTree_by_Hilton_Sharm_El_Sheikh_Sharm_Bay">DoubleTree by Hilton Sharm El Sheikh - Sharm Bay</a><div>Sharm El Sheikh</div></div></div><div class="feedback iupdated iup round20"><div class="status"> <div class="updated">UPDATED</div><div class="date">9 Mar, 2026</div></div><div class="company_link"><div class="image">L</div><a href="/company/456159/Lufni_Giveaways">Lufni Giveaways</a><div>Cairo</div></div></div></li><li><div class="feedback iupdated iup round20"><div class="status"> <div class="updated">UPDATED</div><div class="date">4 Mar, 2026</div></div><div class="company_link"><div class="image">B</div><a href="/company/429262/BROTHERHOOD_FOUNDATION_FOR_INDUSTRY">BROTHERHOOD FOUNDATION FOR INDUSTRY</a><div>Cairo</div></div></div><div class="feedback iupdated iup round20"><div class="status"> <div class="updated">UPDATED</div><div class="date">24 Sep, 2025</div></div><div class="company_link"><div class="image">U</div><a href="/company/418836/Ultimatrue_Engineering_Industries">Ultimatrue Engineering Industries </a><div>Cairo</div></div></div></li><li><div class="feedback iupdated iup round20"><div class="status"> <div class="updated">UPDATED</div><div class="date">11 Jul, 2025</div></div><div class="company_link"><div class="image">M</div><a href="/company/456126/Mohamed_Mosaad_Ghazy_Lawyer_Office">Mohamed Mosaad Ghazy Law Firm</a><div>Kafr El-Sheikh</div></div></div><div class="feedback iupdated iup round20"><div class="status"> <div class="updated">UPDATED</div><div class="date">11 Jul, 2025</div></div><div class="company_link"><div class="image">A</div><a href="/company/451756/Arab_Italian_Group_For_Construction_Development">Arab Italian Group For Construction &amp; Development</a><div>Giza</div></div></div></li></ul></div></div></section></div>
+
+<div class="grey_container index_datahub">
+<section><div class="idh_frame"><div class="idh_panel"><div class="idh_copy"><div class="idh_country">Egypt</div>
+<h2>Business data hub.</h2>
+<div class="ibusiness">
+<div class="idh_description">Access <b>108,248</b> Egypt business contacts in a clean, table-based interface. Quickly find suppliers, distributors, and service companies using advanced search and filtering - without ads, noise, or distractions.</div>
+<a href="/saas" class="pricing_dh round30">Plans & Pricing<span aria-hidden="true">&rarr;</span></a>
+</div></div>
+<div class="idh_visual"><img class="idh_art" src="/img/site/datahub-illustration-blue.png" alt="" width="1280" height="1280" loading="lazy"/><div class="idh_number">108,248</div><div class="idh_label">Database</div></div>
+</div><div class="idh_features"><span><i class="fa fa-table" aria-hidden="true"></i>Table-based interface</span><span><i class="fa fa-sliders" aria-hidden="true"></i>Detailed filters</span><span><i class="fa fa-check" aria-hidden="true"></i>No ads</span><span><i class="fa fa-envelope-o" aria-hidden="true"></i>Emails & WhatsApp numbers</span></div></div></section>
+</div>
+
+
+<section class="white_padding white_padding_less">
+	<h2 class="h2_locations">Popular locations.</h2>	<ul class="icats"><li><a href="/location/Cairo">Cairo <span>53.1k</span></a></li><li><a href="/location/Alexandria">Alexandria <span>24.6k</span></a></li><li><a href="/location/Giza">Giza <span>12.3k</span></a></li><li><a href="/location/Port_Said">Port Said <span>1k</span></a></li><li><a href="/location/Sharm_El_Sheikh">Sharm El Sheikh <span>882</span></a></li><li><a href="/location/El_Gharbeya">El Gharbeya <span>858</span></a></li><li><a href="/location/Hurghada">Hurghada <span>841</span></a></li><li><a href="/browse-business-cities" class="icats_more">See All <span><i class="fa fa-long-arrow-right" aria-hidden="true"></i></span></a></li></ul>   <div class="clear"></div>
+</section>	
+	
+	
+</div>
+<div id="loading"><i class="fa fa-cog fa-spin fa-3x fa-fw"></i></div><div id="fb-root"></div>
+<footer class="saas_site_footer main_site_footer"><section class="saas_site_footer__inner">
+<div class="saas_site_footer__top">
+<div class="footer_box saas_site_footer__links main_site_footer__resources"><h3>Resources</h3><ul>
+<li><a href="/about-us">About Us</a></li><li><a href="/international-business-directories-map">Our Global Network</a></li><li><a href="/saas">Data Hub</a></li><li><a href="/public-holidays">Public Holidays in Egypt</a></li></ul></div>
+<div class="footer_box saas_site_footer__links main_site_footer__users"><h3>Users</h3><ul>
+<li><a href="/create-business-listing">Get Listed</a></li>
+<li><a href="/contact-us/remove:yes">Remove Company</a></li>
+<li><a href="/sign-in">Sign in</a></li>
+</ul>
+</div>
+<div class="footer_box about_us saas_site_footer__brand">
+<div class="footer_logo"><div class="logo_link logo_yello logo_grey" style="background-image: url(/img/logos/yello.png?v=51);"></div></div><h2>Local knowledge. Better market decisions.</h2><div class="main_site_footer__description" tabindex="0">EgypYello.com is a business directory and Data Hub with searchable company listings, contact information, and tools for market research across Egypt.</div>
+<div class="social">
+<a href="https://www.linkedin.com/company/egyptyello" rel="noopener noreferrer" target="_blank" aria-label="LinkedIn page"><i class="bli" aria-hidden="true">&#xe00d;</i></a></div>
+</div>
+</div>
+<div class="main_site_footer__support">
+  <div class="main_site_footer__support_inner">
+    <div class="main_site_footer__support_copy"><span class="main_site_footer__support_label">Support</span>
+      <strong>We&#039;re here to help.</strong>
+      <p>Questions about a listing, your account, or the Data Hub? Talk to our team.</p>
+    </div>
+    <a href="/contact-us">Contact support &rarr;</a>  </div>
+</div>
+<div class="main_site_footer__metrics">
+  <h3>Egypt Network Database</h3>
+  <div class="main_site_footer__stats">
+    <div class="main_site_footer__stat"><strong>108,248</strong><span>Companies</span></div>
+    <div class="main_site_footer__stat"><strong>91</strong><span>Reviews</span></div>
+    <div class="main_site_footer__stat"><strong>2,419</strong><span>Photos</span></div>
+    <div class="main_site_footer__stat"><strong>1,004</strong><span>Products</span></div>
+  </div>
+</div>
+<div class="saas_site_footer__network">
+  <a href="https://www.woomar.com/" rel="nofollow" aria-label="Explore the Woomar directory network"><img src="/img/logos/woomar-footer.png?v=2" width="50" height="33" alt="Woomar" loading="lazy" decoding="async" fetchpriority="low"></a>
+  <div class="saas_site_footer__network_copy"><strong>EgypYello.com is part of the Woomar directory network.</strong>
+    <p>Woomar brings together country-focused business directories and Data Hubs, connecting local discovery with broader market research. <a class="saas_site_footer__network_link" href="https://www.woomar.com/" rel="nofollow">Discover the network &rarr;</a></p>
+  </div>
+</div>
+<div class="saas_site_footer__bottom" id="copyright">
+  <div class="saas_site_footer__legal">By continuing past this page, you agree to our <a href="/terms-of-use">Terms of use</a>, <a href="/terms-of-service">Terms of service</a>, <a href="/saas/terms">Data Hub Terms</a>, <a href="/cookies-policy">Cookies policy</a>, <a href="/privacy-policy">Privacy policy</a>.</div>
+  <div>&copy; 2009 - 2026 EgypYello.com <small>(PRO4)</small>.</div>
+  <div>Operated by Global Business Directory LLC, a United States company.</div>
+</div>
+</section></footer>
+<script>['https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js','/js/main.min.js?v=1281'].forEach(function(src) {var script = document.createElement('script');script.src = src;script.async = false;document.head.appendChild(script);});</script>
+
+<script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a5b6c2ddeee8e1a6',t:'MTc5NDgzNDg5Mg=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a5b6c2ddeee8e1a6',a=document.createElement('script');a.src=o?new URL(u,o).href:u;document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script><script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon='{"version":"2024.11.0","token":"4a02a1ee9ebc4ae2aa9da0ba0100d05c","r":1,"spa":2}' crossorigin="anonymous"></script>
+</body></html>
+
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="utf-8" /><meta http-equiv="Content-Language" content="en" /><meta name="viewport" content="initial-scale=1, maximum-scale=5, minimum-scale=1, user-scalable=1, width=device-width"><title>Seeds Egypt</title><meta name="description" content="List of Seeds in Egypt. Search for Seeds with Phone numbers, Locations, Reviews, Photos"/><link rel="preload" href="/css/main_v2.min.css?v=1281" as="style" /><link rel="stylesheet" type="text/css" href="/css/main_v2.min.css?v=1281" /><link rel="shortcut icon" href="https://www.egyptyello.com/favs/y-96.png" sizes="96x96" type="image/png" /><link rel="manifest" href="/manifest/egmanifest.json"><link rel="apple-touch-icon" href="/favs/y-96.png"><meta name="msapplication-config" content="none" /><meta name="theme-color" content="#ffffff"><meta name="msapplication-navbutton-color" content="#ffffff"><link rel="preconnect" href="https://ajax.googleapis.com"><link rel="preconnect" href="https://maxcdn.bootstrapcdn.com"><link rel="preconnect" href="https://googleads.g.doubleclick.net"><link rel="preconnect" href="https://fundingchoicesmessages.google.com">
+<link rel="alternate" type="application/rss+xml" title="Egypt Business Directory Feed" href="https://www.egyptyello.com/rss">
+<link rel="amphtml" href="https://www.egyptyello.com/companies/seeds?amp=1"><link rel="canonical" href="https://www.egyptyello.com/companies/seeds" /><meta content="en_EG" property="og:locale"><meta property="og:site_name" content="Egypt Business Directory" /><meta property="og:type" content="website" /><meta property="og:title" content="Seeds Egypt" /><meta property="og:url" content="https://www.egyptyello.com/companies/seeds" /><meta property="og:image" content="https://www.egyptyello.com/img/def/yello.webp?v=10" /><meta property="og:image:width" content="1200" /><meta property="og:image:height" content="630" /><meta property="og:description" content="List of Seeds in Egypt. Search for Seeds with Phone numbers, Locations, Reviews, Photos" /><meta name="twitter:card" content="summary_large_image" /><meta name="twitter:card" content="summary_large_image" /><meta name="twitter:title" content="Seeds Egypt" /><meta name="twitter:description" content="List of Seeds in Egypt. Search for Seeds with Phone numbers, Locations, Reviews, Photos" /><meta name="twitter:image" content="https://www.egyptyello.com/img/def/yello.webp?v=10" /><meta name="twitter:image:width" content="1200" /><meta name="twitter:image:height" content="630" /><script async src="https://www.googletagmanager.com/gtag/js?id=G-09S4GW7G5Z"></script><script>window.dataLayer = window.dataLayer || [];function gtag(){dataLayer.push(arguments);}gtag('js', new Date());gtag('config', 'G-09S4GW7G5Z');gtag("config", "G-KJZ6CRN0QB");</script><script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js" data-ad-client="ca-pub-3351151485848212" crossorigin="anonymous"></script><script async src="https://fundingchoicesmessages.google.com/i/pub-3351151485848212?ers=1" nonce="MK2FWOFYsAMP7kvNDFwNDw"></script><script nonce="MK2FWOFYsAMP7kvNDFwNDw">(function() {function signalGooglefcPresent() {if (!window.frames['googlefcPresent']) {if (document.body) {const iframe = document.createElement('iframe'); iframe.style = 'width: 0; height: 0; border: none; z-index: -1000; left: -1000px; top: -1000px;'; iframe.style.display = 'none'; iframe.name = 'googlefcPresent'; document.body.appendChild(iframe);} else {setTimeout(signalGooglefcPresent, 0);}}}signalGooglefcPresent();})();</script></head><body><a id="nav-top"></a>
+<header><nav role="navigation" aria-label="Main Navigation"><a href="https://www.egyptyello.com" title="Egypt Business Directory - EgypYello.com" class="logo_link logo_yello" style="background-image: url(/img/logos/yello.png?v=51);">Egypt Business Directory - EgypYello.com</a><div id="login" class="round20 hidden"></div><div class="userbox userbox_en">
+<div id="userbox_menu"><button id="login_button" aria-label="Sign in" role="button" aria-expanded="true">Sign in</button>
+<a href="/create-business-listing" class="add_business"><span class="bli bli-circle-plus-header top_action_icon" aria-hidden="true"></span> Get Listed</a><a href="/saas" class="add_business"><span class="bli bli-database-header top_action_icon" aria-hidden="true"></span> Data Hub</a></div>
+<button class="m_header_link m_search_link search_call" data-pos="top" aria-label="Search" role="button" aria-expanded="false"><span class="bli bli-search-header header_nav_icon" aria-hidden="true" style="vertical-align:-3px"></span></button>
+<button class="m_header_link m_menu_link" aria-label="Browse" role="button" aria-expanded="false" data-ajaxload="0"><span class="bli bli-menu header_nav_icon" aria-hidden="true" style="vertical-align:-3px"></span></button>
+</div><div id="dm"><div id="dm_in"></div></div>	</nav></header><main><section>
+<div class="tp scroller"><ul itemscope itemtype="https://schema.org/BreadcrumbList"><li itemprop="itemListElement" itemscope itemtype="https://schema.org/ListItem"><a href="/" itemprop="item"><span itemprop="name">Egypt</span></a><meta itemprop="position" content="1" /></li><li itemprop="itemListElement" itemscope itemtype="https://schema.org/ListItem"><a href="/browse-business-keywords" itemprop="item"><span itemprop="name">Services</span></a><meta itemprop="position" content="2" /></li><li>Seeds</li></ul></div><h1>Seeds </h1><div class="ad336 fixed_ad">
+<ins class="adsbygoogle asas" style="display:block" data-ad-client="ca-pub-3351151485848212" data-ad-slot="3758602228" data-ad-format="auto" data-full-width-responsive="true"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({}); </script>
+</div><div id="listings"><div class="pages_container_top"><h2 class="pages_h2">We found <strong>3</strong> companies</h2></div><button aria-label="Map" role="button" aria-expanded="false" id="m_map_link" data-map-ltd="26.820553" data-map-lng="30.802498" data-map-key="AIzaSyCcMIuBjqCeUayKT6vrU8Yw7N9RLs4nkJs" data-map-zoom="11"><span class="bli bli-map list_map_icon" aria-hidden="true" style="vertical-align:-3px"></span>&nbsp;&nbsp;Map</button><div class="company g_0" id="cmap_0" data-cmpid="454417"><div class="company_header"><div class="company_kicker"><span class="company_number">01</span></div><h3><a href="/company/454417/Eldawlia_Fertilzers">Eldawlia Fertilzers</a></h3><div class="address">15 Gharb El Mahtta St, <b>Giza</b>, Egypt</div></div><div class="cont listing_badges"><u class="v"><i class="listing_icon fa-check-circle" role="img" aria-label="Verified" aria-hidden="true"></i> &nbsp;Verified</u><u class="v v4 v_years"><b>+11</b> &nbsp;Years with us</u><u class="v v4 v_years v_business_age"><b>+28</b> &nbsp;Years in business</u></div><div class="clear"></div><div class="cont listing_stats"><div class="listing_stats_scroll scroller"><div class="s"><i class="listing_icon fa-phone" role="img" aria-label="Phone number" aria-hidden="true"></i><span><b>+202-35711835</b></span></div><div class="s"><i class="listing_icon fa-calendar" role="img" aria-label="Calendar" aria-hidden="true"></i><span>1998</span></div><div class="s"><i class="listing_icon fa-envelope" role="img" aria-label="E-mail" aria-hidden="true"></i><span>E-mail</span></div><div class="s"><i class="listing_icon fa-map-marker" role="img" aria-label="Map" aria-hidden="true"></i><span>Map</span></div><div class="s"><i class="listing_icon fa-globe" role="img" aria-label="Website" aria-hidden="true"></i><span>Website</span></div><div class="clear"></div></div></div><div class="clear"></div><div class="mapmarker hidden" data-ltd="30.0160285264796" data-lng="31.2102258910156" data-key="0"></div><div class="company_btns"><a href="/company/454417/Eldawlia_Fertilzers"><i class="listing_icon fa-long-arrow-right" aria-hidden="true"></i>View Profile</a><a href="/sign-in/enquiry:454417" target="_blank" class="act_button" data-act="enquiry" data-actid="454417"><i class="listing_icon fa-envelope-o" role="img" aria-label="Send Enquiry" aria-hidden="true"></i>Send Enquiry</a></div></div>
+<div class="company g_0" data-cmpid="403508"><div class="company_header"><div class="company_kicker"><span class="company_number">02</span></div><h3><a href="/company/403508/EL_SINDBAD_FOR_EXPORT_AND_SHIPPING">EL SINDBAD FOR EXPORT AND SHIPPING</a></h3><div class="address">EL Riadah, Acids Bulidings, Smouha, Smouha, P.O. Box: 21411, <b>Alexandria</b>, Egypt</div></div><div class="cont listing_badges"><u class="v"><i class="listing_icon fa-check-circle" role="img" aria-label="Verified" aria-hidden="true"></i> &nbsp;Verified</u><u class="v v4 v_years v_business_age"><b>+21</b> &nbsp;Years in business</u></div><div class="clear"></div><div class="cont listing_stats"><div class="listing_stats_scroll scroller"><div class="s"><i class="listing_icon fa-phone" role="img" aria-label="Phone number" aria-hidden="true"></i><span><b>+2034251329</b></span></div><div class="s"><i class="listing_icon fa-calendar" role="img" aria-label="Calendar" aria-hidden="true"></i><span>2005</span></div><div class="s"><i class="listing_icon fa-envelope" role="img" aria-label="E-mail" aria-hidden="true"></i><span>E-mail</span></div><div class="s"><i class="listing_icon fa-globe" role="img" aria-label="Website" aria-hidden="true"></i><span>Website</span></div><div class="clear"></div></div></div><div class="clear"></div><div class="company_btns"><a href="/company/403508/EL_SINDBAD_FOR_EXPORT_AND_SHIPPING"><i class="listing_icon fa-long-arrow-right" aria-hidden="true"></i>View Profile</a><a href="/sign-in/enquiry:403508" target="_blank" class="act_button" data-act="enquiry" data-actid="403508"><i class="listing_icon fa-envelope-o" role="img" aria-label="Send Enquiry" aria-hidden="true"></i>Send Enquiry</a></div></div>
+<div class="datahub-promo"><div class="datahub-promo__content">Unlock the full database with advanced filters and visible emails inside Data Hub — <b>Free Trial available</b>.<span class="datahub-promo__meta">No credit card required</span></div><a class="datahub-promo__btn" href="/saas">Plans & Pricing</a></div><div class="company g_0" data-cmpid="403285"><div class="company_header"><div class="company_kicker"><span class="company_number">03</span></div><h3><a href="/company/403285/EGYPTIAN_EXPORTERS_CO">EGYPTIAN EXPORTERS CO</a></h3><div class="address">40 Mustafa Kamel Buildings, St. 12, Apt. 141, P.O. Box: 21311, <b>Alexandria</b>, Egypt</div></div><div class="cont listing_stats"><div class="listing_stats_scroll scroller"><div class="s"><i class="listing_icon fa-phone" role="img" aria-label="Phone number" aria-hidden="true"></i><span><b>20-03-5234166</b></span></div><div class="s"><i class="listing_icon fa-globe" role="img" aria-label="Website" aria-hidden="true"></i><span>Website</span></div><div class="clear"></div></div></div><div class="clear"></div><div class="company_btns company_btns_one"><a href="/company/403285/EGYPTIAN_EXPORTERS_CO"><i class="listing_icon fa-long-arrow-right" aria-hidden="true"></i>View Profile</a></div></div>
+</div>
+<br/>
+</section>
+</main> 
+<div id="m_map" class="gm_canvas fullscreen hidden round20"></div>
+<div id="loading"><i class="fa fa-cog fa-spin fa-3x fa-fw"></i></div><div id="fb-root"></div>
+<footer class="saas_site_footer main_site_footer"><section class="saas_site_footer__inner">
+<div class="saas_site_footer__top">
+<div class="footer_box saas_site_footer__links main_site_footer__resources"><h3>Resources</h3><ul>
+<li><a href="/about-us">About Us</a></li><li><a href="/international-business-directories-map">Our Global Network</a></li><li><a href="/saas">Data Hub</a></li><li><a href="/public-holidays">Public Holidays in Egypt</a></li></ul></div>
+<div class="footer_box saas_site_footer__links main_site_footer__users"><h3>Users</h3><ul>
+<li><a href="/create-business-listing">Get Listed</a></li>
+<li><a href="/contact-us/remove:yes">Remove Company</a></li>
+<li><a href="/sign-in">Sign in</a></li>
+</ul>
+</div>
+<div class="footer_box about_us saas_site_footer__brand">
+<div class="footer_logo"><div class="logo_link logo_yello logo_grey" style="background-image: url(/img/logos/yello.png?v=51);"></div></div><h2>Local knowledge. Better market decisions.</h2><div class="main_site_footer__description" tabindex="0">EgypYello.com is a business directory and Data Hub with searchable company listings, contact information, and tools for market research across Egypt.</div>
+<div class="social">
+<a href="https://www.linkedin.com/company/egyptyello" rel="noopener noreferrer" target="_blank" aria-label="LinkedIn page"><i class="bli" aria-hidden="true">&#xe00d;</i></a></div>
+</div>
+</div>
+<div class="main_site_footer__support">
+  <div class="main_site_footer__support_inner">
+    <div class="main_site_footer__support_copy"><span class="main_site_footer__support_label">Support</span>
+      <strong>We&#039;re here to help.</strong>
+      <p>Questions about a listing, your account, or the Data Hub? Talk to our team.</p>
+    </div>
+    <a href="/contact-us">Contact support &rarr;</a>  </div>
+</div>
+<div class="main_site_footer__metrics">
+  <h3>Egypt Network Database</h3>
+  <div class="main_site_footer__stats">
+    <div class="main_site_footer__stat"><strong>108,248</strong><span>Companies</span></div>
+    <div class="main_site_footer__stat"><strong>91</strong><span>Reviews</span></div>
+    <div class="main_site_footer__stat"><strong>2,419</strong><span>Photos</span></div>
+    <div class="main_site_footer__stat"><strong>1,004</strong><span>Products</span></div>
+  </div>
+</div>
+<div class="saas_site_footer__network">
+  <a href="https://www.woomar.com/" rel="nofollow" aria-label="Explore the Woomar directory network"><img src="/img/logos/woomar-footer.png?v=2" width="50" height="33" alt="Woomar" loading="lazy" decoding="async" fetchpriority="low"></a>
+  <div class="saas_site_footer__network_copy"><strong>EgypYello.com is part of the Woomar directory network.</strong>
+    <p>Woomar brings together country-focused business directories and Data Hubs, connecting local discovery with broader market research. <a class="saas_site_footer__network_link" href="https://www.woomar.com/" rel="nofollow">Discover the network &rarr;</a></p>
+  </div>
+</div>
+<div class="saas_site_footer__bottom" id="copyright">
+  <div class="saas_site_footer__legal">By continuing past this page, you agree to our <a href="/terms-of-use">Terms of use</a>, <a href="/terms-of-service">Terms of service</a>, <a href="/saas/terms">Data Hub Terms</a>, <a href="/cookies-policy">Cookies policy</a>, <a href="/privacy-policy">Privacy policy</a>.</div>
+  <div>&copy; 2009 - 2026 EgypYello.com <small>(PRO4)</small>.</div>
+  <div>Operated by Global Business Directory LLC, a United States company.</div>
+</div>
+</section></footer>
+<script>['https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js','/js/main.min.js?v=1281'].forEach(function(src) {var script = document.createElement('script');script.src = src;script.async = false;document.head.appendChild(script);});</script>
+
+<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon='{"version":"2024.11.0","token":"4a02a1ee9ebc4ae2aa9da0ba0100d05c","r":1,"spa":2}' crossorigin="anonymous"></script>
+</body></html>
+
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="utf-8" /><meta http-equiv="Content-Language" content="en" /><meta name="viewport" content="initial-scale=1, maximum-scale=5, minimum-scale=1, user-scalable=1, width=device-width"><title>Eldawlia Fertilzers - Giza, Egypt - Contact Number, Email Address</title><meta name="description" content="Eldawlia Fertilzers based in Giza, Egypt established in 1998: Contact Details, Phone Number, Email, Address, Website, Location, Opening Hours. Write a Review for Eldawlia Fertilzers. Ask questions the EgypYello.com community."/><link rel="preload" href="/css/main_v2.min.css?v=1281" as="style" /><link rel="stylesheet" type="text/css" href="/css/main_v2.min.css?v=1281" /><link rel="shortcut icon" href="https://www.egyptyello.com/favs/y-96.png" sizes="96x96" type="image/png" /><link rel="manifest" href="/manifest/egmanifest.json"><link rel="apple-touch-icon" href="/favs/y-96.png"><meta name="msapplication-config" content="none" /><meta name="theme-color" content="#ffffff"><meta name="msapplication-navbutton-color" content="#ffffff"><link rel="preconnect" href="https://ajax.googleapis.com"><link rel="preconnect" href="https://maxcdn.bootstrapcdn.com"><link rel="preconnect" href="https://googleads.g.doubleclick.net"><link rel="preconnect" href="https://fundingchoicesmessages.google.com">
+<link rel="alternate" type="application/rss+xml" title="Egypt Business Directory Feed" href="https://www.egyptyello.com/rss">
+<link rel="amphtml" href="https://www.egyptyello.com/company/454417/Eldawlia_Fertilzers?amp=1"><link rel="canonical" href="https://www.egyptyello.com/company/454417/Eldawlia_Fertilzers" /><meta content="en_EG" property="og:locale"><meta property="og:site_name" content="Egypt Business Directory" /><meta property="og:image" content="https://www.egyptyello.com/img/site/default-business2.jpg?v=2" /><meta property="og:image:width" content="1200" /><meta property="og:image:height" content="600" /><meta property="og:type" content="website" /><meta property="og:title" content="Eldawlia Fertilzers - Giza, Egypt - Contact Number, Email Address" /><meta property="og:url" content="https://www.egyptyello.com/company/454417/Eldawlia_Fertilzers" /><meta property="og:description" content="Eldawlia Fertilzers based in Giza, Egypt established in 1998: Contact Details, Phone Number, Email, Address, Website, Location, Opening Hours. Write a Review for Eldawlia Fertilzers. Ask questions the EgypYello.com community." /><meta name="twitter:card" content="summary_large_image" /><meta name="twitter:image" content="https://www.egyptyello.com/img/site/default-business2.jpg?v=2" /><meta name="twitter:image:width" content="1200" /><meta name="twitter:image:height" content="600" /><meta name="twitter:card" content="summary_large_image" /><meta name="twitter:title" content="Eldawlia Fertilzers - Giza, Egypt - Contact Number, Email Address" /><meta name="twitter:description" content="Eldawlia Fertilzers based in Giza, Egypt established in 1998: Contact Details, Phone Number, Email, Address, Website, Location, Opening Hours. Write a Review for Eldawlia Fertilzers. Ask questions the EgypYello.com community." /><script async src="https://www.googletagmanager.com/gtag/js?id=G-09S4GW7G5Z"></script><script>window.dataLayer = window.dataLayer || [];function gtag(){dataLayer.push(arguments);}gtag('js', new Date());gtag('config', 'G-09S4GW7G5Z');gtag("config", "G-KJZ6CRN0QB");</script><script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js" data-ad-client="ca-pub-3351151485848212" crossorigin="anonymous"></script><script async src="https://fundingchoicesmessages.google.com/i/pub-3351151485848212?ers=1" nonce="MK2FWOFYsAMP7kvNDFwNDw"></script><script nonce="MK2FWOFYsAMP7kvNDFwNDw">(function() {function signalGooglefcPresent() {if (!window.frames['googlefcPresent']) {if (document.body) {const iframe = document.createElement('iframe'); iframe.style = 'width: 0; height: 0; border: none; z-index: -1000; left: -1000px; top: -1000px;'; iframe.style.display = 'none'; iframe.name = 'googlefcPresent'; document.body.appendChild(iframe);} else {setTimeout(signalGooglefcPresent, 0);}}}signalGooglefcPresent();})();</script></head><body><a id="nav-top"></a>
+<header><nav role="navigation" aria-label="Main Navigation"><a href="https://www.egyptyello.com" title="Egypt Business Directory - EgypYello.com" class="logo_link logo_yello" style="background-image: url(/img/logos/yello.png?v=51);">Egypt Business Directory - EgypYello.com</a><div id="login" class="round20 hidden"></div><div class="userbox userbox_en">
+<div id="userbox_menu"><button id="login_button" aria-label="Sign in" role="button" aria-expanded="true">Sign in</button>
+<a href="/create-business-listing" class="add_business"><span class="bli bli-circle-plus-header top_action_icon" aria-hidden="true"></span> Get Listed</a><a href="/saas" class="add_business"><span class="bli bli-database-header top_action_icon" aria-hidden="true"></span> Data Hub</a></div>
+<button class="m_header_link m_search_link search_call" data-pos="top" aria-label="Search" role="button" aria-expanded="false"><span class="bli bli-search-header header_nav_icon" aria-hidden="true" style="vertical-align:-3px"></span></button>
+<button class="m_header_link m_menu_link" aria-label="Browse" role="button" aria-expanded="false" data-ajaxload="0"><span class="bli bli-menu header_nav_icon" aria-hidden="true" style="vertical-align:-3px"></span></button>
+</div><div id="dm"><div id="dm_in"></div></div>	</nav></header> 
+<main><section>
+<div class="tp scroller"><ul itemscope itemtype="https://schema.org/BreadcrumbList"><li itemprop="itemListElement" itemscope itemtype="https://schema.org/ListItem"><a href="/" itemprop="item"><span itemprop="name">Egypt</span></a><meta itemprop="position" content="1" /></li><li itemprop="itemListElement" itemscope itemtype="https://schema.org/ListItem"><a href="/location/Giza" itemprop="item"><span itemprop="name">Giza</span></a><meta itemprop="position" content="2" /></li><li itemprop="itemListElement" itemscope itemtype="https://schema.org/ListItem"><a href="/category/Farming/city:Giza" itemprop="item"><span itemprop="name">Farming</span></a><meta itemprop="position" content="3" /></li></ul></div><h1>Eldawlia Fertilzers - Giza, Egypt</h1>	<div id="cmp_top">
+			<div class="cmp_rate"><div class="stars"><i class="fa fa-fw fa-star-o" role="img" aria-label="Star Rating" aria-hidden="true"></i><i class="fa fa-fw fa-star-o" role="img" aria-label="Star Rating" aria-hidden="true"></i><i class="fa fa-fw fa-star-o" role="img" aria-label="Star Rating" aria-hidden="true"></i><i class="fa fa-fw fa-star-o" role="img" aria-label="Star Rating" aria-hidden="true"></i><i class="fa fa-fw fa-star-o" role="img" aria-label="Star Rating" aria-hidden="true"></i></div><span class="rate">0.0</span><span class="reviews_count">0 Reviews</span></div>
+		<div class="cmp_buttons">
+	<a href="/sign-in/review:454417" class="review_button act_button" data-act="review" data-actid="454417">Write a Review</a><a href="/edit/454417" class="update_button">Update Info</a><button id="share_call" role="button" aria-label="Share this listing"><i class="fa fa-share"></i></button>	</div>
+	</div>
+	<div class="ad728 fixed_ad"><ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-3351151485848212" data-ad-slot="6480766417" data-ad-format="auto" data-full-width-responsive="true"></ins><script>(adsbygoogle = window.adsbygoogle || []).push({});</script></div>		
+<div id="left">
+	<div id="cmp_nav" data-selected=".nav_home"><div id="cmp_nav_slider" class="scroller"><nav>
+<a href="/company/454417/Eldawlia_Fertilzers#contacts" class="nav_home">Contacts</a><a href="/company/454417/Eldawlia_Fertilzers#map" class="nav_map">Map</a><a href="/company/454417/Eldawlia_Fertilzers#reviews" class="nav_reviews">Reviews</a><a href="/company/454417/Eldawlia_Fertilzers#questions" class="nav_qa">Q&A</a></nav></div></div>   
+	<a name="contacts"></a>
+	<div id="company_item" class="cmp_details">
+				<div class="cmp_marks scroller scroller_with_ul"><ul><li><div class="vvv vvv_verified r_3px"><i class="fa fa-check" role="img" aria-label="Verified" aria-hidden="true"></i><b>Verified</b><br/>Listing</div></li><li><div class="vvv vvv_years r_3px"><i>+11</i><b>Years</b><br/>With Us</div></li><li><div class="vvv vvv_years vvv_business_age r_3px"><i>+28</i><b>Years in</b><br/>business</div></li></ul></div><div class="info"><div class="label">Company name</div><div class="text" id="company_name">Eldawlia Fertilzers</div></div><div class="info"><div class="label">Address</div><div class="text location"><div id="company_address">15 Gharb El Mahtta St, <b>Giza</b>, Egypt</div><div class="location_links"><a href="/company/454417/Eldawlia_Fertilzers#map"id="show_map_quick">View Map</a><a href="https://maps.google.com/maps?daddr=30.0160285264796,31.2102258910156&amp;saddr=" rel="noopener" target="_blank">Get Directions <i class="fa fa-long-arrow-right" role="img" aria-label="User actions" aria-hidden="true"></i></a></div></div></div><div class="info"><div class="label">Contact number</div><div class="text phone"><a href="tel:+202-35711835">+202-35711835</a></div></div><div class="info"><div class="label">Mobile phone</div><div class="text"><a href="tel:01063844846">01063844846</a></div></div><div class="info"><div class="label">Fax</div><div class="text">+202-35710837</div></div><div class="info"><div class="label">Website address</div><div class="text weblinks"><a href="/redir/454417?u=eldawlia.com.eg" target="_blank" rel="noopener nofollow">eldawlia.com.eg</a></div></div><a name="hours"></a><div id="open_hours" class="info oh r_6px"><div class="label">Working hours</div><ul><li><small>Monday:</small> 08-15</li><li><small>Tuesday:</small> 08-15</li><li><small>Wednesday:</small> 08-15</li><li><small>Thursday:</small> 08-15</li><li><small>Friday:</small> Closed</li><li><small>Saturday:</small> 08-15</li><li><small>Sunday:</small> 08-15</li></ul></div><div class="extra_info"><div class="info"><div class="label">Contact Person</div> Ahmed El Sokkary</div><div class="info"><div class="label">Company manager</div> Abdel Salam ElGabaly</div><div class="info"><div class="label">Establishment year</div> 1998</div><div class="info"><div class="label">Employees</div> 26-50</div></div><div class="info"><div class="label">E-mail address</div><div class="text"><a href="/sign-in/enquiry:454417" title="Send Enquiry" class="blue_button send_email act_button profile_action" data-act="enquiry" data-actid="454417"><i class="fa fa-envelope-o" role="img" aria-label="E-mail" aria-hidden="true"></i><span class="profile_action_label">Send Enquiry</span></a></div></div><a name="map"></a><div class="info info_map"><div class="label">Location map</div><div id="map_canvas" class="gm_canvas gm_bg r10" data-map-ltd="30.0160285264796" data-map-lng="31.2102258910156" data-map-key="AIzaSyCcMIuBjqCeUayKT6vrU8Yw7N9RLs4nkJs" data-map-autoload="0"><button id="show_map" aria-label="Show Map" role="button" aria-expanded="false">Show Map</button></div><div id="map_expander" class="hidden">Expand Map</div>
+</div>
+ 
+<div class="info"><div class="label">Listed in categories</div><div class="tags profile_tags">
+	<a href="/category/Farming" class="profile_category">Farming</a><a href="/category/Agricultural_chemicals" class="profile_category">Agricultural Chemicals</a><a href="/category/Agricultural_supplies" class="profile_category">Agricultural Supplies</a><a href="/companies/Fertilizers_Retailer" class="profile_keyword">Fertilizers Retailer</a><a href="/companies/Liquid_Fertilizers" class="profile_keyword">Liquid Fertilizers</a><a href="/companies/Solid_Fertilzers" class="profile_keyword">Solid Fertilzers</a><a href="/companies/seeds" class="profile_keyword">Seeds</a> 
+</div><div class="clear"></div></div> 
+
+   
+	</div>  
+</div>
+<div id="right"><div class="ad600"><ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-3351151485848212" data-ad-slot="9697273825" data-ad-format="auto" data-full-width-responsive="true"></ins><script>(adsbygoogle = window.adsbygoogle || []).push({});</script></div></div> 
+<div class="clear"></div>	
+<div class="datahub-promo"><div class="datahub-promo__content">Unlock the full database with advanced filters and visible emails inside Data Hub — <b>Free Trial available</b>.<span class="datahub-promo__meta">No credit card required</span></div><a class="datahub-promo__btn" href="/saas">Plans & Pricing</a></div>
+<div class="cmp_more">
+	<div class="ad728-none"><ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-3351151485848212" data-ad-slot="3091354890" data-ad-format="auto" data-full-width-responsive="true"></ins><script>(adsbygoogle = window.adsbygoogle || []).push({});</script></div>
+		<a name="reviews"></a><h2>Reviews</h2><div class="general_rate"><div class="stars"></div><div class="general_rate_t">0 Reviews</div><div class="clear"></div><div class="rate rate_0 rate_big">0.0</div><div class="rate_gap">&nbsp;</div><a href="/sign-in/review:454417" class="blue_button act_button profile_action" data-act="review" data-actid="454417"><span class="profile_action_label">Write a Review</span></a><div class="clear"></div></div><div class="text">This company has no reviews. Be the first to share your experiences!</div><a name="questions"></a><h2>Questions & Answers</h2><div class="general_rate"><div class="rate rate_big">0</div><div class="rate_gap">&nbsp;</div><a href="/sign-in/question:454417" class="blue_button act_button profile_action" data-act="question" data-actid="454417"><span class="profile_action_label">Ask a Question</span></a><div class="clear"></div></div><div class="text">Have questions? Get answers from Eldawlia Fertilzers or EgypYello.com users. Visitors haven’t asked any questions yet.</div>  
+</div>
+<div class="v_business round20">
+	<div class="v_gap"></div><div class="v_header"><i class="verified_check" aria-hidden="true">&#xe02c;</i><h3>Verified Business</h3></div>	
+	<div class="text">The accuracy of the company profile for <b>Eldawlia Fertilzers</b> is validated by the company owner, representative, or directory administrator.<br/>Last update on <strong><time datetime="2015-08-16 12:06:27">16 Aug, 2015</time></strong><br/>Registered with us on <strong><time datetime="2015-08-16 12:02:42">16 Aug, 2015</time></strong></div>	
+<div class="text"><a href="/edit/454417" class="blue_button profile_aux_action">Update Info</a><a href="/contact-us/report:454417" class="report_button profile_aux_action">Report Listing</a></div>
+<div class="light" id="update_light"><div class="light_h"><i class="fa fa-exclamation-circle" aria-hidden="true"></i><i class="fa fa-times-circle-o light_close" aria-hidden="true" id="update_light_close"></i></div><br/>For security reasons this listing is locked from public updates. If you represent this company, please contact us directly.<br/><br/><a href="/contact-us/update:454417" class="blue_button">Contact us</a></div>
+</div>
+  
+<script type="application/ld+json"> {
+"@context": "http://schema.org",
+"@type": "LocalBusiness",
+"@id": "https://www.egyptyello.com/company/454417/Eldawlia_Fertilzers",
+"name": "Eldawlia Fertilzers",
+"image": "https://www.egyptyello.com/img/site/default-photo.png",
+"address": {"@type": "PostalAddress","streetAddress": "15 Gharb El Mahtta St","addressLocality": "Giza","addressRegion": "","addressCountry": "EG"},
+"telephone": "+202-35711835"       
+,"url": "http://eldawlia.com.eg","geo": {"@type": "GeoCoordinates","latitude": "30.0160285264796","longitude": "31.2102258910156"}} </script>
+<div id="related"><h4>Related Searches</h4><div class="cats"><ul><li><a href="/category/Farming/city:Giza">Farming in Giza</a></li><li><a href="/category/Agricultural_chemicals/city:Giza">Agricultural Chemicals in Giza</a></li><li><a href="/category/Agricultural_supplies/city:Giza">Agricultural Supplies in Giza</a></li></ul></div></div>	
+		
+</section></main> 
+<div class="s_box" id="share_box"><div class="s_box_title">Share this listing</div><div class="s_box_in share_box_in">
+<a href="https://wa.me/?text=https%3A%2F%2Fwww.egyptyello.com%2Fcompany%2F454417%2FEldawlia_Fertilzers" rel="noopener,noindex" target="_blank" title="Send to WhatsApp" class="wh"><i class="fa fa-whatsapp" aria-hidden="true"></i> Send to WhatsApp</a><a href="https://www.egyptyello.com/company/454417/Eldawlia_Fertilzers" title="Copy Link" class="link" id="copy_link" data-text="Copied"><i class="fa fa-link" aria-hidden="true"></i> Copy Link</a><a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fwww.egyptyello.com%2Fcompany%2F454417%2FEldawlia_Fertilzers" rel="noopener,noindex" target="_blank" title="Share on Facebook" class="fb"><i class="fa fa-facebook" aria-hidden="true"></i> Share on Facebook</a><a href="https://www.linkedin.com/shareArticle?mini=true&amp;url=https%3A%2F%2Fwww.egyptyello.com%2Fcompany%2F454417%2FEldawlia_Fertilzers" rel="noopener,noindex" target="_blank" title="Share on Linkedin" class="ln"><i class="fa fa-linkedin" aria-hidden="true"></i> Share on Linkedin</a></div><a href="#" id="share_close" class="dm_close"><i class="fa fa-window-close" role="img" aria-label="Close" aria-hidden="true"></i></a></div>
+<div id="loading"><i class="fa fa-cog fa-spin fa-3x fa-fw"></i></div><div id="fb-root"></div>
+<footer class="saas_site_footer main_site_footer"><section class="saas_site_footer__inner">
+<div class="saas_site_footer__top">
+<div class="footer_box saas_site_footer__links main_site_footer__resources"><h3>Resources</h3><ul>
+<li><a href="/about-us">About Us</a></li><li><a href="/international-business-directories-map">Our Global Network</a></li><li><a href="/saas">Data Hub</a></li><li><a href="/public-holidays">Public Holidays in Egypt</a></li></ul></div>
+<div class="footer_box saas_site_footer__links main_site_footer__users"><h3>Users</h3><ul>
+<li><a href="/create-business-listing">Get Listed</a></li>
+<li><a href="/contact-us/remove:yes">Remove Company</a></li>
+<li><a href="/sign-in">Sign in</a></li>
+</ul>
+</div>
+<div class="footer_box about_us saas_site_footer__brand">
+<div class="footer_logo"><div class="logo_link logo_yello logo_grey" style="background-image: url(/img/logos/yello.png?v=51);"></div></div><h2>Local knowledge. Better market decisions.</h2><div class="main_site_footer__description" tabindex="0">EgypYello.com is a business directory and Data Hub with searchable company listings, contact information, and tools for market research across Egypt.</div>
+<div class="social">
+<a href="https://www.linkedin.com/company/egyptyello" rel="noopener noreferrer" target="_blank" aria-label="LinkedIn page"><i class="bli" aria-hidden="true">&#xe00d;</i></a></div>
+</div>
+</div>
+<div class="main_site_footer__support">
+  <div class="main_site_footer__support_inner">
+    <div class="main_site_footer__support_copy"><span class="main_site_footer__support_label">Support</span>
+      <strong>We&#039;re here to help.</strong>
+      <p>Questions about a listing, your account, or the Data Hub? Talk to our team.</p>
+    </div>
+    <a href="/contact-us">Contact support &rarr;</a>  </div>
+</div>
+<div class="main_site_footer__metrics">
+  <h3>Egypt Network Database</h3>
+  <div class="main_site_footer__stats">
+    <div class="main_site_footer__stat"><strong>108,248</strong><span>Companies</span></div>
+    <div class="main_site_footer__stat"><strong>91</strong><span>Reviews</span></div>
+    <div class="main_site_footer__stat"><strong>2,419</strong><span>Photos</span></div>
+    <div class="main_site_footer__stat"><strong>1,004</strong><span>Products</span></div>
+  </div>
+</div>
+<div class="saas_site_footer__network">
+  <a href="https://www.woomar.com/" rel="nofollow" aria-label="Explore the Woomar directory network"><img src="/img/logos/woomar-footer.png?v=2" width="50" height="33" alt="Woomar" loading="lazy" decoding="async" fetchpriority="low"></a>
+  <div class="saas_site_footer__network_copy"><strong>EgypYello.com is part of the Woomar directory network.</strong>
+    <p>Woomar brings together country-focused business directories and Data Hubs, connecting local discovery with broader market research. <a class="saas_site_footer__network_link" href="https://www.woomar.com/" rel="nofollow">Discover the network &rarr;</a></p>
+  </div>
+</div>
+<div class="saas_site_footer__bottom" id="copyright">
+  <div class="saas_site_footer__legal">By continuing past this page, you agree to our <a href="/terms-of-use">Terms of use</a>, <a href="/terms-of-service">Terms of service</a>, <a href="/saas/terms">Data Hub Terms</a>, <a href="/cookies-policy">Cookies policy</a>, <a href="/privacy-policy">Privacy policy</a>.</div>
+  <div>&copy; 2009 - 2026 EgypYello.com <small>(PRO4)</small>.</div>
+  <div>Operated by Global Business Directory LLC, a United States company.</div>
+</div>
+</section></footer>
+<script>['https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js','/js/main.min.js?v=1281'].forEach(function(src) {var script = document.createElement('script');script.src = src;script.async = false;document.head.appendChild(script);});</script>
+
+<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon='{"version":"2024.11.0","token":"4a02a1ee9ebc4ae2aa9da0ba0100d05c","r":1,"spa":2}' crossorigin="anonymous"></script>
+</body></html>
+
+
+

@@ -1,0 +1,48 @@
+# ---------------------------------------------------------------
+# google-maps-scraper lives in its own repository:
+# https://github.com/Durgesh-Coherent/googel-map-2
+# ---------------------------------------------------------------
+google-maps-scraper/
+
+# ---------------------------------------------------------------
+# Scraped data & run output (code-only repo)
+# ---------------------------------------------------------------
+output/
+logs/
+progress/
+tradeholding/data/
+*.db
+*.sqlite
+*.sqlite3
+*.log
+*.jsonl
+
+# Runtime state / caches
+egyptyello/company_cache.json
+egyptyello/progress.json
+
+# ---------------------------------------------------------------
+# Python
+# ---------------------------------------------------------------
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# ---------------------------------------------------------------
+# Secrets & local env
+# ---------------------------------------------------------------
+.env
+.env.*
+*.pem
+*.key
+
+# ---------------------------------------------------------------
+# OS / editor
+# ---------------------------------------------------------------
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

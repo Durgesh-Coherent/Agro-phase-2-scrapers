@@ -1,0 +1,106 @@
+continents:
+  - code: AFRICA
+    name: Africa
+    incontinentid: "1"
+    incontinent: Africa
+    countries: []
+
+  - code: ASIA
+    name: Asia
+    incontinentid: "2"
+    incontinent: Asia
+    countries:
+      - name: India
+        slug: india
+        incountryid: "091"
+        incountry: India
+      - name: United Arab Emirates
+        slug: united_arab_emirates
+        incountryid: "187"
+        incountry: United_Arab_Emirates
+      - name: Saudi Arabia
+        slug: saudi_arabia
+        incountryid: "182"
+        incountry: Saudi_Arabia
+      - name: Kuwait
+        slug: kuwait
+        incountryid: "172"
+        incountry: Kuwait
+      - name: Oman
+        slug: oman
+        incountryid: "159"
+        incountry: Oman
+      - name: Qatar
+        slug: qatar
+        incountryid: "180"
+        incountry: Qatar
+      - name: Bahrain
+        slug: bahrain
+        incountryid: "022"
+        incountry: Bahrain
+      - name: China
+        slug: china
+        incountryid: "046"
+        incountry: China
+      - name: Japan
+        slug: japan
+        incountryid: "100"
+        incountry: Japan
+      - name: South Korea
+        slug: south_korea
+        incountryid: "184"
+        incountry: Korea_South
+      - name: Singapore
+        slug: singapore
+        incountryid: "183"
+        incountry: Singapore
+
+  - code: EUROPE
+    name: Europe
+    incontinentid: "3"
+    incontinent: Europe
+    countries:
+      - name: Germany
+        slug: germany
+        incountryid: "083"
+        incountry: Germany
+      - name: France
+        slug: france
+        incountryid: "069"
+        incountry: France
+      - name: United Kingdom
+        slug: united_kingdom
+        incountryid: "206"
+        incountry: UK
+      - name: Italy
+        slug: italy
+        incountryid: "098"
+        incountry: Italy
+      - name: Spain
+        slug: spain
+        incountryid: "200"
+        incountry: Spain
+      - name: Denmark
+        slug: denmark
+        incountryid: "060"
+        incountry: Denmark
+      - name: Norway
+        slug: norway
+        incountryid: "196"
+        incountry: Norway
+      - name: Sweden
+        slug: sweden
+        incountryid: "201"
+        incountry: Sweden
+      - name: Belgium
+        slug: belgium
+        incountryid: "030"
+        incountry: Belgium
+      - name: Netherlands
+        slug: netherlands
+        incountryid: "195"
+        incountry: Netherlands
+      - name: Luxembourg
+        slug: luxembourg
+        incountryid: "268"
+        incountry: Luxembourg
